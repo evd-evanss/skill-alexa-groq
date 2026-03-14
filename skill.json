@@ -6,21 +6,13 @@
           "uri": "arn:aws:lambda:us-east-1:388806798322:function:b401a0f7-35a7-4480-b780-2d6cc16fa517:Release_0"
         },
         "interfaces": [],
-        "locales": {},
+        "locales": {
+          "pt-BR": {}
+        },
         "regions": {
           "NA": {
             "endpoint": {
               "uri": "arn:aws:lambda:us-east-1:388806798322:function:b401a0f7-35a7-4480-b780-2d6cc16fa517:Release_0"
-            }
-          },
-          "EU": {
-            "endpoint": {
-              "uri": "arn:aws:lambda:eu-west-1:388806798322:function:b401a0f7-35a7-4480-b780-2d6cc16fa517:Release_0"
-            }
-          },
-          "FE": {
-            "endpoint": {
-              "uri": "arn:aws:lambda:us-west-2:388806798322:function:b401a0f7-35a7-4480-b780-2d6cc16fa517:Release_0"
             }
           }
         }
@@ -32,10 +24,18 @@
       "isAvailableWorldwide": true,
       "locales": {
         "pt-BR": {
-          "name": "ChatGPT"
+          "name": "Chat Groq",
+          "summary": "Assistente inteligente usando Groq Llama 3",
+          "description": "Uma skill para conversar com a inteligência artificial da Groq.",
+          "examplePhrases": [
+            "Alexa, abrir Chat Groq",
+            "Quanto é dois mais dois",
+            "sair"
+          ],
+          "keywords": ["ai", "chat", "groq", "gpt"]
         }
       },
-      "testingInstructions": "Sample Testing Instructions."
+      "testingInstructions": "Diga 'abrir Chat Groq' e faça uma pergunta."
     }
   }
 }
