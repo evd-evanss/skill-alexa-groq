@@ -13,7 +13,7 @@ O custo é por uso e pode variar conforme modelo e volume de tokens.
   - Em tipo de experiência selecione: Other > Custom > Alexa-hosted (Python)
   - Hosting region: Pode deixar o padrão (US East (N. Virginia))
   - Templates: Clique em Import Skill
-  - Insira o endereço: https://github.com/alexandremendoncaalvaro/skill-alexa-chatgpt4.git
+  - Insira o endereço: https://github.com/alexandremendoncaalvaro/skill-alexa-chatgpt4.git](https://github.com/evd-evanss/skill-alexa-groq)
 
 - Vá na aba "Code"
 - Configure a chave da Groq (recomendado via variável de ambiente):
